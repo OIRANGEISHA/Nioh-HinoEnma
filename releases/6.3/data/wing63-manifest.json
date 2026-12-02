@@ -1,0 +1,105 @@
+{
+  "format": "HNWING63-1",
+  "data": "wing63.bin.gz",
+  "sha256": "8295057163c94240f4d9ceebead2222042814efd7dd1a43b963fc54a3ec0b076",
+  "bytes": 388579,
+  "uncompressed_bytes": 823386,
+  "regions": [
+    {
+      "file": "archive_01.lnk",
+      "offset": 123752,
+      "length": 16,
+      "name": "archive motion lengths",
+      "original_sha256": "0aa63242606e27fd6fb71b572ccc557d18e5878e9c1e171ee206c83348ee7fa0",
+      "patched_sha256": "ac1e19565753572735169c43908eae66b4aae0f00d8343734427d1e6d84a0fe7",
+      "forward": {
+        "literal_ops": 1,
+        "literal_bytes": 16,
+        "largest_literal": 16
+      },
+      "reverse": {
+        "literal_ops": 1,
+        "literal_bytes": 16,
+        "largest_literal": 16
+      }
+    },
+    {
+      "file": "archive_01.lnk",
+      "offset": 2951712768,
+      "length": 4129264,
+      "name": "model 275",
+      "original_sha256": "f11663daec0bded90beff1607e3f5d01989971f68d3a4767c5192e36c20e6268",
+      "patched_sha256": "c85b1651ab4e9fe8ee65aa52d651fec026a10e8f894bee20209bc718473d67e3",
+      "forward": {
+        "copy_ops": 260,
+        "copy_bytes": 4124545,
+        "literal_ops": 247,
+        "literal_bytes": 4719,
+        "largest_literal": 28
+      },
+      "reverse": {
+        "copy_ops": 295,
+        "copy_bytes": 4124823,
+        "literal_ops": 288,
+        "literal_bytes": 4441,
+        "largest_literal": 28
+      }
+    },
+    {
+      "file": "archive_01.lnk",
+      "offset": 18088325120,
+      "length": 6035856,
+      "name": "motion 3866 with adjacent padding",
+      "original_sha256": "85e6d8fb28123653a42fbd7ce91e6f0f388659f2609ef934fe7661835922d2d1",
+      "patched_sha256": "a03d5a1df32bb2105c52f6fb7cbf7156c4b92deedc6cd2966998843021137f7b",
+      "forward": {
+        "copy_ops": 23538,
+        "copy_bytes": 5934930,
+        "literal_ops": 18166,
+        "literal_bytes": 100926,
+        "largest_literal": 1798
+      },
+      "reverse": {
+        "copy_ops": 23446,
+        "copy_bytes": 5934948,
+        "literal_ops": 18124,
+        "literal_bytes": 100908,
+        "largest_literal": 1898
+      }
+    },
+    {
+      "file": "load_inf_01.bin",
+      "offset": 46400,
+      "length": 4,
+      "name": "load table motion length",
+      "original_sha256": "c2f16b87d27cdf09111211fe03d9bedaaacdc34498ccb42a63e247e13df5980a",
+      "patched_sha256": "d24ba1013b94669f6867ff401a29568c3920a1073debdbcfc95067fde7636798",
+      "forward": {
+        "literal_ops": 1,
+        "literal_bytes": 4,
+        "largest_literal": 4
+      },
+      "reverse": {
+        "literal_ops": 1,
+        "literal_bytes": 4,
+        "largest_literal": 4
+      }
+    }
+  ],
+  "files": [
+    {
+      "file": "archive_01.lnk",
+      "length": 18307411968,
+      "original_sha256": "57fbecf48ccc12d05593d38185c3770fa7a22d50b0704b766c0a2ced86bad954",
+      "applied_sha256": "f34edd0f0b57852c427ebe3d5250bf222938698122323d061030a8a502c48f8d",
+      "restored_sha256": "57fbecf48ccc12d05593d38185c3770fa7a22d50b0704b766c0a2ced86bad954"
+    },
+    {
+      "file": "load_inf_01.bin",
+      "length": 52204,
+      "original_sha256": "6a570de6f032bd3184c194be47e753785988c3858c1770d6750d539a179756e2",
+      "applied_sha256": "566c702621f8602d228080b5f868f43ec4e438cae118e51491d985b07884782b",
+      "restored_sha256": "6a570de6f032bd3184c194be47e753785988c3858c1770d6750d539a179756e2"
+    }
+  ]
+}

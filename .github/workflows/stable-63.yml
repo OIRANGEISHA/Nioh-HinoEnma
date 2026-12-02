@@ -1,0 +1,44 @@
+name: Publish 1.0.0 from verified 6.3
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/stable-63.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-stable-1-0-0
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'OIRANGEISHA/Nioh-HinoEnma' && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - name: Preserve published source bytes
+        shell: pwsh
+        run: git config --global core.autocrlf false
+
+      - name: Check out the release source commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Build and self-test the Windows launcher
+        shell: pwsh
+        run: ./releases/6.3/build.ps1 -Configuration Release
+
+      - name: Verify the shipping executable and prepare source
+        run: python .github/scripts/publish_stable63.py prepare
+
+      - name: Verify draft downloads, publish stable and verify latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python .github/scripts/publish_stable63.py publish
